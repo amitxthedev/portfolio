@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amit Rajwar</title>
+    <meta name="description" content="Full Stack Java Developer — React, Spring Boot, MySQL, AWS. Building things that work." />
+    <meta property="og:title" content="Amit Rajwar — Full Stack Developer" />
+    <meta property="og:description" content="Full Stack Java Developer — React, Spring Boot, MySQL, AWS. Building things that work." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Ubuntu:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              bw: {
+                0: '#000000',
+                50: '#0a0a0a',
+                100: '#111111',
+                200: '#1a1a1a',
+                300: '#262626',
+                400: '#404040',
+                500: '#737373',
+                600: '#a3a3a3',
+                700: '#d4d4d4',
+                800: '#ededed',
+                900: '#ffffff',
+              },
+            },
+            fontFamily: {
+              sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+              display: ['"Ubuntu"', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
