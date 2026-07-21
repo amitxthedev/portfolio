@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { motion, useInView, useScroll, useTransform } from 'framer-motion'
 import { FiExternalLink, FiGithub, FiLayers, FiCloud } from 'react-icons/fi'
-import { SiReact, SiSpringboot, SiMysql, SiFirebase } from 'react-icons/si'
+import { SiReact, SiSpringboot, SiMysql, SiFirebase, SiTailwindcss } from 'react-icons/si'
 
 const projects = [
   {
@@ -25,6 +25,13 @@ const projects = [
     highlights: ['Geolocation', 'Real-time Chat', 'Mobile-First'],
     github: 'https://github.com/amitxthedev/NearByConnect', live: 'https://nearbyconnect.fun/',
   },
+  {
+    title: 'Shoply', subtitle: 'Ecommerce Landing',
+    description: "Premium fashion ecommerce landing page — monochrome design, smooth animations, mega menu nav, and a focus carousel for products. Fully responsive across all devices.",
+    tags: ['React', 'Tailwind CSS', 'Vite', 'Responsive'], year: '2026', role: 'Frontend Developer',
+    highlights: ['Monochrome Design', 'Smooth Animations', 'Responsive'],
+    github: 'https://github.com/amitxthedev/Shoply-Ecommerce-Landing-Page', live: 'https://shoplylanding.vercel.app/',
+  },
 ]
 
 const tagIcons = {
@@ -33,6 +40,7 @@ const tagIcons = {
   MySQL: <SiMysql size={10} />, AWS: <FiCloud size={10} />,
   Firebase: <SiFirebase size={10} />, 'REST APIs': <FiCloud size={10} />,
   Responsive: <FiLayers size={10} />,
+  'Tailwind CSS': <SiTailwindcss size={10} />,
 }
 
 function ProjectCard({ project, index, isInView }) {
